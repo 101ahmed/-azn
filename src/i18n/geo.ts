@@ -1,0 +1,111 @@
+import type { Locale } from './types'
+
+const regions: Record<Locale, Record<string, string>> = {
+  ar: {
+    all: 'كل الأقاليم',
+    idf: 'إيل دو فرانس',
+    'auvergne-rhone-alpes': 'أوفيرني رون ألب',
+    paca: 'بروفانس ألب كوت دازور',
+    occitanie: 'أوكسيتانيا',
+    'pays-de-la-loire': 'باي دو لا لوار',
+    'hauts-de-france': 'أوت دو فرانس',
+    normandie: 'نورماندي',
+    bretagne: 'بريتاني',
+    centre: 'سانتر فال دو لوار',
+    bourgogne: 'بورغوني فرانش كونتي',
+    'grand-est': 'الغراند إست',
+    'nouvelle-aquitaine': 'نوفيل أكيتين',
+    corse: 'كورسيكا',
+  },
+  fr: {
+    all: 'Toutes les régions',
+    idf: 'Île-de-France',
+    'auvergne-rhone-alpes': 'Auvergne-Rhône-Alpes',
+    paca: "Provence-Alpes-Côte d'Azur",
+    occitanie: 'Occitanie',
+    'pays-de-la-loire': 'Pays de la Loire',
+    'hauts-de-france': 'Hauts-de-France',
+    normandie: 'Normandie',
+    bretagne: 'Bretagne',
+    centre: 'Centre-Val de Loire',
+    bourgogne: 'Bourgogne-Franche-Comté',
+    'grand-est': 'Grand Est',
+    'nouvelle-aquitaine': 'Nouvelle-Aquitaine',
+    corse: 'Corse',
+  },
+  en: {
+    all: 'All regions',
+    idf: 'Île-de-France',
+    'auvergne-rhone-alpes': 'Auvergne-Rhône-Alpes',
+    paca: 'Provence–Alpes–Côte d’Azur',
+    occitanie: 'Occitanie',
+    'pays-de-la-loire': 'Pays de la Loire',
+    'hauts-de-france': 'Hauts-de-France',
+    normandie: 'Normandy',
+    bretagne: 'Brittany',
+    centre: 'Centre-Val de Loire',
+    bourgogne: 'Bourgogne-Franche-Comté',
+    'grand-est': 'Grand Est',
+    'nouvelle-aquitaine': 'Nouvelle-Aquitaine',
+    corse: 'Corsica',
+  },
+}
+
+const cities: Record<Locale, Record<string, string>> = {
+  ar: {
+    paris: 'باريس (وأونلاين)',
+    cdg: 'مطار شارل دو غول / فرساي',
+    lyon: 'ليون',
+    marseille: 'مرسيليا',
+    toulouse: 'تولوز',
+    nantes: 'نانت',
+    lille: 'ليل',
+    bordeaux: 'بوردو',
+    strasbourg: 'ستراسبورغ',
+    nice: 'نيس',
+    rennes: 'رين',
+    rouen: 'روان',
+    clermont: 'كليرمون فيران',
+    montpellier: 'مونبيلييه',
+  },
+  fr: {
+    paris: 'Paris (en ligne)',
+    cdg: 'Aéroport CDG / Versailles',
+    lyon: 'Lyon',
+    marseille: 'Marseille',
+    toulouse: 'Toulouse',
+    nantes: 'Nantes',
+    lille: 'Lille',
+    bordeaux: 'Bordeaux',
+    strasbourg: 'Strasbourg',
+    nice: 'Nice',
+    rennes: 'Rennes',
+    rouen: 'Rouen',
+    clermont: 'Clermont-Ferrand',
+    montpellier: 'Montpellier',
+  },
+  en: {
+    paris: 'Paris (incl. online)',
+    cdg: 'CDG airport / Versailles area',
+    lyon: 'Lyon',
+    marseille: 'Marseille',
+    toulouse: 'Toulouse',
+    nantes: 'Nantes',
+    lille: 'Lille',
+    bordeaux: 'Bordeaux',
+    strasbourg: 'Strasbourg',
+    nice: 'Nice',
+    rennes: 'Rennes',
+    rouen: 'Rouen',
+    clermont: 'Clermont-Ferrand',
+    montpellier: 'Montpellier',
+  },
+}
+
+export function regionName(id: string, l: Locale): string {
+  return regions[l][id] ?? id
+}
+
+export function cityName(id: string, l: Locale): string {
+  return cities[l][id] ?? id
+}

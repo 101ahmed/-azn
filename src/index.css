@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700&display=swap');
+
+:root {
+  --text: #3d3a45;
+  --text-h: #1a1823;
+  --muted: #6b6578;
+  --bg: #f4f2ef;
+  --surface: #fff;
+  --card: #fff;
+  --border: #e2ded8;
+  --accent: #1e3a5f;
+  --accent-strong: #0d2847;
+  --accent-soft: rgba(30, 58, 95, 0.1);
+  --badge-bg: rgba(200, 32, 48, 0.12);
+  --chip-hover: rgba(30, 58, 95, 0.06);
+  --link: #0d4f8c;
+  --ring: #1e3a5f;
+  --shadow: 0 4px 20px rgba(20, 18, 30, 0.06);
+  font-family: 'Tajawal', system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #c4c0cc;
+    --text-h: #f2f0f5;
+    --muted: #8f8a9a;
+    --bg: #12101a;
+    --surface: #1c1a24;
+    --card: #1f1d29;
+    --border: #353242;
+    --accent: #6ba3d4;
+    --accent-strong: #8fc4e8;
+    --accent-soft: rgba(107, 163, 212, 0.15);
+    --badge-bg: rgba(220, 80, 90, 0.2);
+    --chip-hover: rgba(255, 255, 255, 0.05);
+    --link: #8fc4e8;
+    --ring: #6ba3d4;
+    --shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+}
+
+#root {
+  min-height: 100dvh;
+  max-width: 100%;
+  width: 100%;
+  border: none;
+  text-align: start;
+  margin: 0;
+  display: block;
+}
+
+h1 {
+  font-size: clamp(1.6rem, 4vw, 2rem);
+  font-weight: 700;
+  margin: 0;
+  color: var(--text-h);
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}

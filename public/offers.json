@@ -1,0 +1,14 @@
+[
+  {
+    "id": "remote-sample-lille",
+    "title": "مثال: جلب من JSON — تخفيضات محليّة (ليل)",
+    "store": "Exemple Enseigne",
+    "regionId": "hauts-de-france",
+    "cityId": "lille",
+    "discountPercent": 18,
+    "validUntil": "2026-06-01",
+    "category": "grocery",
+    "details": "هذا العرض يُحمَّل من ملف public/offers.json عند تفعيل VITE_OFFERS_URL. استبدل البيانات أو اربط خادماًك.",
+    "sourceUrl": "https://www.economie.gouv.fr/"
+  }
+]
